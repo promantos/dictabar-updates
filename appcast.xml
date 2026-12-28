@@ -8,16 +8,16 @@
 
     <!-- Newest item first. release.sh rewrites this file. -->
     <item>
-      <title>Dictabar 0.6.28</title>
-      <sparkle:version>44</sparkle:version>
-      <sparkle:shortVersionString>0.6.28</sparkle:shortVersionString>
-      <pubDate>Tue, 20 Oct 2026 20:03:51 +0000</pubDate>
+      <title>Dictabar 0.6.29</title>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.6.29</sparkle:shortVersionString>
+      <pubDate>Mon, 28 Dec 2026 18:50:00 +0000</pubDate>
       <enclosure
-        url="https://github.com/promantos/dictabar-updates/releases/download/v0.6.28/Dictabar-0.6.28.zip"
-        sparkle:version="44"
-        sparkle:shortVersionString="0.6.28"
-        length="13927186"
-        sparkle:edSignature="rOjJXZDhz04tCCMt04xOLZiGO5TiWd5yxKWNBu+9RCV2XzHRvw5LAZNd5koW5c0T7RKrtoHf5fmZlMJ1w/lmDA=="
+        url="https://github.com/promantos/dictabar-updates/releases/download/v0.6.29/Dictabar-0.6.29.zip"
+        sparkle:version="45"
+        sparkle:shortVersionString="0.6.29"
+        length="14725329"
+        sparkle:edSignature="WcPyjbNUqQpP1ln/AvlzdW+/IKOv6L0WOpziy61UZDiZsTJ3QVIlGI6nn0Af+FSNf8lJhLjk6OCXtEn7Hj+KBw=="
         type="application/octet-stream"
       />
     </item>
